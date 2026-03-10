@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/Cellar/sfml/3.0.2/include -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Minecraft2D.dir/src/hitbox.cpp.o -c /Users/mrdem308/CLionProjects/minecraft2/src/hitbox.cpp",
+  "file": "/Users/mrdem308/CLionProjects/minecraft2/src/hitbox.cpp",
+  "output": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/Minecraft2D.dir/src/hitbox.cpp.o"
+},
+{
+  "directory": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/Cellar/sfml/3.0.2/include -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Minecraft2D.dir/src/main.cpp.o -c /Users/mrdem308/CLionProjects/minecraft2/src/main.cpp",
+  "file": "/Users/mrdem308/CLionProjects/minecraft2/src/main.cpp",
+  "output": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/Minecraft2D.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/Cellar/sfml/3.0.2/include -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Minecraft2D.dir/src/map.cpp.o -c /Users/mrdem308/CLionProjects/minecraft2/src/map.cpp",
+  "file": "/Users/mrdem308/CLionProjects/minecraft2/src/map.cpp",
+  "output": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/Minecraft2D.dir/src/map.cpp.o"
+},
+{
+  "directory": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/Cellar/sfml/3.0.2/include -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Minecraft2D.dir/src/player.cpp.o -c /Users/mrdem308/CLionProjects/minecraft2/src/player.cpp",
+  "file": "/Users/mrdem308/CLionProjects/minecraft2/src/player.cpp",
+  "output": "/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/Minecraft2D.dir/src/player.cpp.o"
+}
+]

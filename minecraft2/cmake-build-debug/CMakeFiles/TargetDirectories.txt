@@ -1,0 +1,3 @@
+/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/Minecraft2D.dir
+/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/mrdem308/CLionProjects/minecraft2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
